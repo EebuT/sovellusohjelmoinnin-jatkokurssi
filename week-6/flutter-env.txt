@@ -1,0 +1,30 @@
+Flutter 3.47.9 • channel stable • https://github.com/flutter/flutter.git
+Framework • revision c197ca5199 (6 weeks ago) • 2026-10-29 10:10:20 -0400
+Engine • hash 9e025265bef30b838c0c1b68cad19decf97048f2 (revision 89c39edfdf) (1 months ago) • 2026-10-27 19:51:20.000Z
+Tools • Dart 3.13.7 • DevTools 2.60.0
+Doctor summary (to see all details, run flutter doctor -v):
+[√] Flutter (Channel stable, 3.47.9, on Microsoft Windows [Version 10.0.26300.9974], locale fi-FI)
+[√] Windows Version (Windows 11 or higher, 26H2, 2009)
+[!] Android toolchain - develop for Android devices (Android SDK version 36.0.0)
+    X cmdline-tools component is missing.
+      Try installing or updating Android Studio.
+      Alternatively, download the tools from https://developer.android.com/studio#command-line-tools-only and make sure to set the ANDROID_HOME environment variable.
+      See https://developer.android.com/studio/command-line for more details.
+    X Android license status unknown.
+      Run `flutter doctor --android-licenses` to accept the SDK licenses.
+      See https://flutter.dev/to/windows-android-setup for more details.
+[√] Chrome - develop for the web
+[√] Visual Studio - develop Windows apps (Visual Studio Community 2022 17.12.0)
+[√] Connected device (4 available)
+[√] Network resources
+
+! Doctor found issues in 1 category.
+Found 4 connected devices:
+  sdk gphone16k x86 64 (mobile) • emulator-5554 • android-x64    • Android 17 (API 37) (emulator)
+  Windows (desktop)             • windows       • windows-x64    • Microsoft Windows [Version 10.0.26300.9974]
+  Chrome (web)                  • chrome        • web-javascript • Google Chrome 158.0.8127.108
+  Edge (web)                    • edge          • web-javascript • Microsoft Edge 156.0.4314.50
+
+Run "flutter emulators" to list and start any available device emulators.
+
+If you expected another device to be detected, please run "flutter doctor" to diagnose potential issues. You may also try increasing the time to wait for connected devices with the "--device-timeout" flag. Visit https://flutter.dev/setup/ for troubleshooting tips.

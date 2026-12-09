@@ -1,0 +1,28 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "flutter_explorer",
+            "cwd": "flutter_explorer",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "flutter_explorer (profile mode)",
+            "cwd": "flutter_explorer",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "flutter_explorer (release mode)",
+            "cwd": "flutter_explorer",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}
